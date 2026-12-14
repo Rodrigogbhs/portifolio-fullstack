@@ -30,7 +30,7 @@ torneioapp.css              estilos da apresentação do sistema
 assets/icons/              logos das tecnologias (Devicon, baixados — funcionam offline)
 assets/fonts/              Cascadia Code variável (WOFF2 normal/itálico + licença OFL)
 assets/images/             foto (JPG original + WebP 480/960), avatar, imagem de compartilhamento
-assets/images/portfolio/   capturas dos quatro projetos em WebP
+assets/images/portfolio/   capturas dos cinco projetos em WebP
 assets/*.pdf               currículos (PT e EN)
 favicon.ico, icon-96.png,
 apple-touch-icon.png       ícones da aba, do Google e do iPhone
@@ -74,15 +74,18 @@ foi preservada; a fonte é **Cascadia Code**, variável e servida localmente em 
 A foto original aparece nos retratos da apresentação e da biografia, sem
 sobreposição ou mudança ao passar o mouse.
 
-A seção de tecnologias apresenta as ferramentas de desenvolvimento e as habilidades
-em hacking ético, pentest web e análise de vulnerabilidades. O Kali Linux usa apenas
+A seção de tecnologias apresenta as ferramentas de desenvolvimento, incluindo
+Go (Golang) no grupo de servidor e na aba `stack.json`, e as habilidades em
+hacking ético, pentest web e análise de vulnerabilidades. O Kali Linux usa apenas
 o dragão branco do [pacote oficial](https://gitlab.com/kalilinux/documentation/press-pack/-/blob/main/Kali/Logomark/kali-dragon-white.svg),
 sem alterações e sem o wordmark. A atribuição está em `assets/icons/NOTICE-kali-linux.md`.
 
 ## Portfólio visual
 
-A seção `#portfolio` apresenta TorneioApp, Virlene Alves, Barbearia Toussaint
-e Veener em uma grade responsiva. As imagens abrem no diálogo já usado pelas
+A seção `#portfolio` dá destaque ao [Stone Barber Club](https://stonebarberclub.com.br/),
+apresentado como site vendido e entregue ao cliente, com link para o site no ar,
+e reúne TorneioApp, Virlene Alves,
+Barbearia Toussaint e Veener em uma grade responsiva. As imagens abrem no diálogo já usado pelas
 páginas de projeto; Escape e o botão Fechar encerram a prévia e restauram o foco.
 Sem JavaScript, os links continuam abrindo as capturas diretamente.
 
@@ -95,7 +98,7 @@ Automações do blog continuam usando o mesmo gerador, formato e rascunhos locai
 As capturas são locais e não dependem dos projetos em execução. Para atualizá-las,
 substitua os WebP em `assets/images/portfolio/` e ajuste os atributos `width` e `height`.
 Elas representam os projetos reais, incluindo os espaços reservados para fotos e o
-catálogo vazio da Veener; não são links para sites publicados.
+catálogo vazio da Veener. O cartão do Stone Barber Club também tem um link para o site publicado.
 
 ### TorneioApp
 
