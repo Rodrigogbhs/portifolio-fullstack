@@ -1,132 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Materiais de estudo PHP | Dev.Rodrigo</title>
-  <meta name="description" content="Conheça a coleção PHP de dev.rodrigo: PHP 150, PHP System Design, PHP Business Lab, Trio PHP e a amostra gratuita com 5 mapas.">
-  <meta name="author" content="Rodrigo Guimarães">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1f1f28">
+  <title>Trio PHP — Do código ao negócio | dev.rodrigo</title>
+  <meta name="description" content="Aprenda PHP moderno, projete sistemas e explore 20 oportunidades de software. Conheça os três materiais digitais da coleção Trio PHP.">
   <link rel="canonical" href="https://devrodfullstack-portifolio.vercel.app/materiais">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Dev.Rodrigo">
-  <meta property="og:title" content="Materiais de estudo PHP — Dev.Rodrigo">
-  <meta property="og:description" content="Aprenda PHP moderno, arquitetura de software e negócios. Conheça a coleção e baixe 5 mapas gratuitos.">
-  <meta property="og:url" content="https://devrodfullstack-portifolio.vercel.app/materiais">
+  <meta property="og:title" content="Trio PHP — Do código ao negócio">
+  <meta property="og:description" content="150 mapas de PHP, 50 mapas de arquitetura e 20 ideias de software. Uma coleção para aprender, projetar e criar soluções.">
   <meta property="og:image" content="https://devrodfullstack-portifolio.vercel.app/assets/images/produtos/trio-php.webp">
+  <meta property="og:url" content="https://devrodfullstack-portifolio.vercel.app/materiais">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.ico">
   <link rel="preload" href="assets/fonts/cascadia-code.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="root-os.css">
-  <script src="root-os.js" defer></script>
+  <link rel="stylesheet" href="materiais-vendas.css">
 </head>
-<body class="root-os">
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header wrap" id="inicio">
-    <a href="index.html" class="brand" aria-label="Dev Rodrigo, início"><span class="brand-icon" aria-hidden="true">r:</span><span>dev<span class="amber">.</span>rodrigo.os</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu +</button>
-    <nav class="site-nav" id="main-nav" aria-label="Menu principal"><a href="index.html#portfolio">./projetos</a><a href="index.html#sobre">./sobre</a><a href="index.html#tecnologias">./skills</a><a href="blog.html">./blog</a><a href="materiais.html" class="nav-materials" aria-current="page">./materiais</a><a href="index.html#contato" class="nav-contact">Vamos conversar <span aria-hidden="true">↗</span></a></nav>
-  </header>
-  <main id="conteudo" class="materials-main wrap">
-    <a class="inline-link" href="index.html">← Voltar ao portfólio</a>
-    <h1>Materiais de estudo<span class="cursor" aria-hidden="true">_</span></h1>
-    <p class="materials-intro">Aprenda PHP, projete sistemas e transforme código em soluções reais.</p>
-    <div class="materials-jump">
-      <a href="#colecao" class="button primary">Conhecer a coleção <span aria-hidden="true">↓</span></a>
-      <a href="#amostra-gratuita" class="button secondary">Baixar 5 mapas grátis <span aria-hidden="true">↓</span></a>
+<body>
+  <a href="#conteudo" class="skip">Ir para o conteúdo</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Voltar ao portfólio dev.rodrigo"><span class="brand-symbol" aria-hidden="true">r:</span><span>dev<span class="accent">.</span>rodrigo<span class="brand-extension">.os</span></span></a>
+      <nav aria-label="Navegação da página">
+        <a class="nav-link" href="#materiais">Materiais</a>
+        <a class="nav-link" href="#amostra">Amostra grátis</a>
+        <a class="button button-small" href="#oferta">Ver a oferta</a>
+      </nav>
     </div>
-    <section class="catalog-section" id="colecao" aria-labelledby="catalog-title">
-      <div class="catalog-heading"><h2 id="catalog-title">Coleção PHP</h2><p>Materiais digitais por dev.rodrigo</p></div>
-      <article class="catalog-featured" aria-labelledby="trio-title">
-        <img src="assets/images/produtos/trio-php.webp" width="1200" height="750" alt="Capa Trio PHP: Código, Arquitetura e Negócios" fetchpriority="high" decoding="async">
-        <div class="catalog-featured-copy">
-          <p class="catalog-label">COLEÇÃO COMPLETA · 3 PRODUTOS</p>
-          <h3 id="trio-title">Trio PHP<span class="amber">.</span></h3>
-          <p class="catalog-description">Aprenda, projete e venda software. Os três materiais reunidos para ir do código às soluções de negócio.</p>
-          <ul class="catalog-includes">
-            <li>PHP 150 — 150 mapas de PHP moderno</li>
-            <li>System Design — 50 mapas de arquitetura</li>
-            <li>Business Lab — 20 ideias de negócios</li>
-          </ul>
-          <div class="catalog-purchase">
-            <div><p class="catalog-price">R$ 97,00</p><p class="catalog-payment">à vista</p></div>
-            <a class="button primary catalog-buy" href="https://pay.cakto.com.br/eugiofe_1532582" target="_blank" rel="noopener noreferrer">Comprar Trio PHP <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+  </header>
+  <main id="conteudo">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span>COLEÇÃO PHP · 3 MATERIAIS DIGITAIS</p>
+        <h1 id="hero-title">Aprenda PHP.<br>Projete sistemas.<br><em>Crie soluções reais.</em></h1>
+        <p class="hero-description">Transforme conceitos em código, código em arquitetura e arquitetura em ideias de software para pequenos negócios. Uma coleção visual, prática e feita para estudar no seu ritmo.</p>
+        <div class="hero-price">
+          <div class="current-price"><span class="price-label">Trio PHP completo</span><strong><small>R$</small> 97<span>,00</span></strong></div>
+          <div class="price-note"><s>R$ 119,70 separadamente</s><span>Economize R$ 22,70</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://pay.cakto.com.br/eugiofe_1532582" target="_blank" rel="noopener noreferrer">Quero o Trio PHP</a>
+          <a class="button button-outline" href="#amostra">Experimentar de graça</a>
+        </div>
+        <p class="hero-reassurance">Pagamento pela Cakto &nbsp;·&nbsp; 14 dias de garantia no Trio</p>
+      </div>
+      <div class="hero-visual">
+        <div class="cover-frame">
+          <div class="frame-bar"><span><i aria-hidden="true"></i> dev.rodrigo / trio-php</span><span>PDF</span></div>
+          <img class="hero-cover" src="assets/images/produtos/trio-php.webp" width="1200" height="750" alt="Trio PHP: código, arquitetura e negócios — PHP 150, System Design e Business Lab" fetchpriority="high">
+          <div class="hero-metrics">
+            <div><strong>150</strong><span>mapas de PHP</span></div>
+            <div><strong>50</strong><span>mapas de arquitetura</span></div>
+            <div><strong>20</strong><span>ideias de software</span></div>
           </div>
         </div>
-      </article>
-      <div class="catalog-grid">
-        <article class="catalog-product" aria-labelledby="php150-product-title">
-          <img src="assets/images/produtos/php150.webp" width="1200" height="750" alt="Capa PHP 150: 150 mapas de PHP moderno" decoding="async" loading="lazy">
-          <div class="catalog-product-copy">
-            <p class="catalog-label">PROGRAMAÇÃO</p>
-            <h3 id="php150-product-title">PHP 150</h3>
-            <p class="catalog-description">150 mapas para estudar PHP moderno, revisar fundamentos e consolidar conceitos com exemplos de código.</p>
-            <div class="catalog-purchase">
-              <div><p class="catalog-price">R$ 39,90</p><p class="catalog-payment">à vista</p></div>
-              <a class="button secondary catalog-buy" href="https://pay.cakto.com.br/esx2yri_1532497" target="_blank" rel="noopener noreferrer">Comprar PHP 150 <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="catalog-product" aria-labelledby="system-design-title">
-          <img src="assets/images/produtos/php-system-design.webp" width="1200" height="750" alt="Capa PHP System Design: 50 mapas de arquitetura" decoding="async" loading="lazy">
-          <div class="catalog-product-copy">
-            <p class="catalog-label">ARQUITETURA</p>
-            <h3 id="system-design-title">PHP System Design</h3>
-            <p class="catalog-description">50 mapas para desenvolver raciocínio de arquitetura, entender sistemas e melhorar suas decisões de projeto.</p>
-            <div class="catalog-purchase">
-              <div><p class="catalog-price">R$ 29,90</p><p class="catalog-payment">à vista</p></div>
-              <a class="button secondary catalog-buy" href="https://pay.cakto.com.br/a39d6q5_1532524" target="_blank" rel="noopener noreferrer">Comprar System Design <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="catalog-product" aria-labelledby="business-lab-title">
-          <img src="assets/images/produtos/php-business-lab.webp" width="1200" height="750" alt="Capa PHP Business Lab: 20 ideias de negócios" decoding="async" loading="lazy">
-          <div class="catalog-product-copy">
-            <p class="catalog-label">NEGÓCIOS</p>
-            <h3 id="business-lab-title">PHP Business Lab</h3>
-            <p class="catalog-description">20 ideias de software para vender. Descubra como aplicar PHP e Laravel a problemas reais de pequenas empresas e criar soluções de negócio.</p>
-            <div class="catalog-purchase">
-              <div><p class="catalog-price">R$ 49,90</p><p class="catalog-payment">à vista</p></div>
-              <a class="button secondary catalog-buy" href="https://pay.cakto.com.br/39td4zj_1532570" target="_blank" rel="noopener noreferrer">Comprar Business Lab <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
-            </div>
-          </div>
-        </article>
       </div>
-      <p class="catalog-checkout">Compras realizadas no checkout da Cakto. Confira o valor final e as opções de pagamento antes de concluir.</p>
     </section>
-    <section class="catalog-section" id="amostra-gratuita" aria-labelledby="free-title">
-      <div class="catalog-heading"><h2 id="free-title">Comece de graça</h2><p>Experimente o formato dos mapas</p></div>
-    <article class="materials-card" aria-labelledby="php150-title">
-      <div class="window-title"><span><i class="square" aria-hidden="true"></i> materiais/PHP150-amostra-gratis.pdf</span><span>PDF</span></div>
-      <div class="materials-grid">
-        <div class="materials-copy">
-          <p class="eyebrow blue">PHP MODERNO</p>
-          <h2 id="php150-title">PHP 150<span class="amber">.</span></h2>
-          <p class="materials-lead">5 mapas gratuitos para começar.</p>
-          <p class="materials-description">Uma amostra da coleção de 150 mapas de PHP moderno. Estude conceitos, exemplos de código e teste seu conhecimento com missões e gabarito.</p>
-          <a class="button primary materials-download" href="assets/PHP150-amostra-gratis.pdf" download="PHP150-amostra-gratis.pdf">Baixar os 5 mapas gratuitos <span aria-hidden="true">↓</span></a>
-          <p class="materials-meta">PDF · 7 páginas · 107 KB · Sem cadastro</p>
+
+    <section class="bridge" aria-labelledby="bridge-title">
+      <div class="container bridge-inner">
+        <h2 id="bridge-title">Saber escrever código é só o começo.</h2>
+        <p>O próximo passo é saber <strong>o que construir, como estruturar e para quem resolver.</strong> O Trio PHP conecta esses três conhecimentos em uma trilha de estudo: fundamentos, arquitetura e negócios.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="materiais" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">CONTEÚDO DA COLEÇÃO</p><h2 id="products-title">Do primeiro conceito<br>à sua próxima solução.</h2></div>
+        <p>Escolha o material para seu momento ou leve os três juntos por um preço menor.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <img class="product-img" src="assets/images/produtos/php150.webp" width="1200" height="750" alt="PHP 150 — 150 mapas de PHP moderno" loading="lazy">
+          <div class="product-body">
+            <p class="product-category">CÓDIGO</p>
+            <h3>PHP 150</h3>
+            <p>Construa uma base sólida em PHP com mapas visuais que explicam conceitos e mostram o código em ação.</p>
+            <ul class="checks">
+              <li>150 mapas mentais de PHP moderno</li>
+              <li>Exemplos de código por assunto</li>
+              <li>Missões práticas com gabarito</li>
+            </ul>
+            <div class="product-footer"><span>R$ 39,90 <small>à vista</small></span><a href="https://pay.cakto.com.br/esx2yri_1532497" target="_blank" rel="noopener noreferrer" class="button button-outline">Comprar PHP 150</a></div>
+          </div>
+        </article>
+        <article class="product product-design">
+          <img class="product-img" src="assets/images/produtos/php-system-design.webp" width="1200" height="750" alt="PHP System Design — 50 mapas de arquitetura" loading="lazy">
+          <div class="product-body">
+            <p class="product-category">ARQUITETURA</p>
+            <h3>PHP System Design</h3>
+            <p>Passe da sintaxe para as decisões de arquitetura. Aprenda a pensar na estrutura e no funcionamento de sistemas.</p>
+            <ul class="checks">
+              <li>50 mapas de arquitetura</li>
+              <li>Cache, filas, dados e segurança</li>
+              <li>5 estudos de caso e missões</li>
+            </ul>
+            <div class="product-footer"><span>R$ 29,90 <small>à vista</small></span><a href="https://pay.cakto.com.br/a39d6q5_1532524" target="_blank" rel="noopener noreferrer" class="button button-outline">Comprar System Design</a></div>
+          </div>
+        </article>
+        <article class="product product-business">
+          <img class="product-img" src="assets/images/produtos/php-business-lab.webp" width="1200" height="750" alt="PHP Business Lab — 20 ideias de software para vender" loading="lazy">
+          <div class="product-body">
+            <p class="product-category">NEGÓCIOS</p>
+            <h3>PHP Business Lab</h3>
+            <p>Descubra problemas de pequenas empresas que podem se tornar oportunidades de software com PHP e Laravel.</p>
+            <ul class="checks">
+              <li>20 ideias de software</li>
+              <li>Problema, público e preço para testar</li>
+              <li>Plano de MVP e validação em 7 dias</li>
+            </ul>
+            <div class="product-footer"><span>R$ 49,90 <small>à vista</small></span><a href="https://pay.cakto.com.br/39td4zj_1532570" target="_blank" rel="noopener noreferrer" class="button button-outline">Comprar Business Lab</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section sample-section" id="amostra" aria-labelledby="sample-title">
+      <div class="container sample">
+        <div class="sample-art">
+          <img src="assets/images/php150-amostra.webp" width="840" height="594" alt="Amostra real do PDF PHP 150, com cinco mapas gratuitos" loading="lazy">
         </div>
-        <figure class="materials-preview">
-          <img src="assets/images/php150-amostra.webp" width="840" height="594" alt="Capa da amostra PHP 150, com a lista dos cinco mapas de estudo" decoding="async">
-        </figure>
+        <div>
+          <p class="eyebrow">EXPERIMENTE ANTES DE COMPRAR</p>
+          <h2 id="sample-title">5 mapas gratuitos.<br>Sem cadastro.</h2>
+          <p>Veja como os mapas funcionam na prática e teste seu conhecimento com as missões e o gabarito da amostra.</p>
+          <ul class="sample-topics"><li>Comparações estritas</li><li>array_map</li><li>Construtores</li><li>Armazenamento de senhas</li><li>XSS: saída segura</li></ul>
+          <a href="assets/PHP150-amostra-gratis.pdf" class="button button-outline" download="PHP150-amostra-gratis.pdf">Baixar os 5 mapas grátis</a>
+          <p class="subtle">PDF · 7 páginas · Download gratuito</p>
+        </div>
       </div>
-      <div class="materials-topics">
-        <h3>O que você vai estudar</h3>
-        <ul>
-          <li>Comparações estritas</li>
-          <li>array_map</li>
-          <li>Construtores</li>
-          <li>Armazenamento de senhas</li>
-          <li>XSS: saída segura</li>
-        </ul>
+    </section>
+
+    <section class="section container offer-section" id="oferta" aria-labelledby="offer-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">A COLEÇÃO COMPLETA</p><h2 id="offer-title">Leve os três. Pague menos.</h2></div>
+        <p>Uma escolha para quem quer aprender PHP e ir além do código.</p>
       </div>
-    </article>
+      <div class="offer">
+        <div class="offer-list">
+          <h3>Tudo o que está incluído</h3>
+          <div class="offer-item"><span>PHP 150<small>150 mapas de PHP</small></span><strong>R$ 39,90</strong></div>
+          <div class="offer-item"><span>PHP System Design<small>50 mapas de arquitetura</small></span><strong>R$ 29,90</strong></div>
+          <div class="offer-item"><span>PHP Business Lab<small>20 ideias de software</small></span><strong>R$ 49,90</strong></div>
+          <div class="offer-total"><span>Total separado</span><strong>R$ 119,70</strong></div>
+        </div>
+        <div class="offer-price">
+          <p class="offer-tag">Economize R$ 22,70 com o Trio</p>
+          <p class="offer-number"><small>R$</small> 97<span>,00</span></p>
+          <p class="subtle">Preço à vista da coleção completa</p>
+          <a class="button button-primary" href="https://pay.cakto.com.br/eugiofe_1532582" target="_blank" rel="noopener noreferrer">Quero os 3 materiais</a>
+          <div class="guarantee">
+            <span class="guarantee-mark" aria-hidden="true">✓</span>
+            <div><strong>14 dias de garantia no Trio</strong><p>Conforme a oferta informada no checkout da Cakto.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container faq" id="perguntas" aria-labelledby="faq-title">
+      <div class="section-heading"><div><p class="eyebrow">ANTES DE COMPRAR</p><h2 id="faq-title">Dúvidas frequentes</h2></div></div>
+      <div class="faq-list">
+        <details><summary>Preciso saber PHP para começar?</summary><p>O PHP 150 é destinado a quem quer aprender desde os fundamentos. O System Design é mais indicado para quem já conhece o básico da linguagem. Você pode avançar no próprio ritmo.</p></details>
+        <details><summary>Qual é o formato dos materiais?</summary><p>São materiais digitais em PDF. O PHP 150 e System Design incluem mapas de estudo e missões; o Business Lab apresenta ideias de software e planos de validação de MVP.</p></details>
+        <details><summary>Posso comprar apenas um dos materiais?</summary><p>Sim. Os três produtos estão disponíveis separadamente na seção de materiais acima. O Trio reúne os três com desconto sobre o valor individual.</p></details>
+        <details><summary>Existe garantia?</summary><p>Sim. As ofertas da Cakto informam 7 dias de garantia para compras individuais e 14 dias para o Trio PHP. Consulte as condições no checkout.</p></details>
+        <details><summary>Como funciona o pagamento?</summary><p>Escolha o produto e siga para o checkout da Cakto. Veja lá os meios de pagamento, parcelamento, valor final e condições da compra.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container final-inner">
+        <div><h2>Do código à solução<span class="accent">.</span></h2><p>Comece a construir seu próximo projeto com mais clareza.</p></div>
+        <a class="button button-primary" href="https://pay.cakto.com.br/eugiofe_1532582" target="_blank" rel="noopener noreferrer">Quero o Trio PHP · R$ 97,00</a>
+      </div>
     </section>
   </main>
-  <footer class="site-footer wrap"><span>© 2026 RODRIGO GUIMARÃES</span><span>Feito de código, café e curiosidade.</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <footer class="container footer"><a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">r:</span>dev<span class="accent">.</span>rodrigo</a><p>© 2026 Rodrigo Guimarães · Materiais de estudo</p><a href="index.html">Voltar ao portfólio</a></footer>
 </body>
 </html>
