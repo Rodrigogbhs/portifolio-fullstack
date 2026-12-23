@@ -330,3 +330,38 @@ h1, h2, h3 { font-weight: 600; line-height: 1.2; }
   html { scroll-behavior: auto; }
   .button, .project-image > img, .blog-entry, .contact-arrow { transition: none; }
 }
+
+/* Materiais gratuitos: mantém a identidade visual do Root OS. */
+.site-nav .nav-materials { color: var(--amber); }
+.site-nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+.materials-main { padding-block: 42px 72px; border-bottom: 1px solid var(--line); }
+.materials-main > h1 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -1.8px; margin-top: 32px; }
+.materials-intro { color: var(--muted); margin: 14px 0 32px; font-size: 13px; }
+.materials-card { border: 1px solid var(--line-strong); box-shadow: 5px 5px 0 var(--surface); }
+.materials-card > .window-title { background: var(--surface); overflow-wrap: anywhere; }
+.materials-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 32px; padding: clamp(22px, 4vw, 48px); }
+.materials-copy h2 { font-size: clamp(36px, 5vw, 58px); line-height: 1.1; margin-block: 14px; letter-spacing: -2px; }
+.materials-lead { font-size: clamp(17px, 2vw, 23px); line-height: 1.45; }
+.materials-description { margin-top: 16px; color: var(--muted); font-size: 12px; max-width: 55ch; }
+.materials-download { margin-top: 28px; min-height: 48px; font-size: 12px; }
+.materials-meta { margin-top: 12px; color: var(--muted); font-size: 10px; }
+.materials-preview { border: 1px solid var(--line-strong); background: var(--surface); padding: 8px; }
+.materials-preview img { width: 100%; height: auto; }
+.materials-topics { padding: 24px clamp(22px, 4vw, 48px); background: var(--surface); border-top: 1px solid var(--line-strong); }
+.materials-topics h3 { color: var(--blue); font-size: 13px; margin-bottom: 16px; }
+.materials-topics ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.materials-topics li { padding: 6px 10px; border: 1px solid var(--line-strong); font-size: 11px; }
+@media (min-width: 621px) and (max-width: 750px) {
+  .site-nav { gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+}
+@media (max-width: 760px) {
+  .materials-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .materials-preview { max-width: 520px; }
+}
+@media (max-width: 620px) {
+  .materials-main { padding-block: 28px 48px; }
+  .materials-main > h1 { margin-top: 24px; }
+  .materials-intro { font-size: 12px; margin-bottom: 24px; }
+  .materials-download { width: 100%; gap: 8px; }
+  .materials-card > .window-title { font-size: 8px; padding-inline: 10px; }
+}
